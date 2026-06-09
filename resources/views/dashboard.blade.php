@@ -14,7 +14,6 @@
             font-family: system-ui, sans-serif;
         }
 
-        /* SIDEBAR */
         .sidebar {
             width: 250px;
             height: 100vh;
@@ -55,12 +54,10 @@
             color: white;
         }
 
-        /* MAIN */
         .main {
             margin-left: 250px;
         }
 
-        /* TOPBAR */
         .topbar {
             height: 65px;
             background: #0f172a;
@@ -81,12 +78,10 @@
             font-size: 13px;
         }
 
-        /* CONTENT */
         .content {
             padding: 25px;
         }
 
-        /* CARD */
         .card-dark {
             background: #0f172a;
             border: 1px solid #1f2937;
@@ -111,7 +106,6 @@
             margin-top: 5px;
         }
 
-        /* BUTTON */
         .btn-logout {
             font-size: 13px;
             padding: 6px 12px;
@@ -121,7 +115,6 @@
 
 <body>
 
-<!-- SIDEBAR -->
 <div class="sidebar">
     <div class="brand">STOCKIFY</div>
 
